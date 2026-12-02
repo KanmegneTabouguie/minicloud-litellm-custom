@@ -1,6 +1,5 @@
 # minicloud-litellm-custom — Enterprise AI Gateway
 
-[![CI](https://github.com/andrelair-platform/minicloud-litellm-custom/actions/workflows/ci.yml/badge.svg)](https://github.com/andrelair-platform/minicloud-litellm-custom/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Supply chain: cosign](https://img.shields.io/badge/supply%20chain-cosign%20signed-green)](https://github.com/sigstore/cosign)
 
@@ -9,10 +8,9 @@ Unified 8 cloud and local LLM providers behind a single OpenAI-compatible endpoi
 enterprise governance: PII/DLP guardrails, department key budgets, circuit breaker, and
 full Langfuse LLMOps tracing.
 
-**Live endpoint:** <https://litellm.devandre.sbs/v1/models>  
-**Admin UI:** <https://litellm.devandre.sbs/>  
-**Portfolio:** <https://www.devandre.sbs>  
-**Docs:** <https://andrelair-platform.github.io/minicloud-platform-docs/>
+**Portfolio:** <https://www.devandre.sbs>
+
+_The live endpoint + admin UI were self-hosted on the (now-decommissioned) cluster — see the dept-key governance doc + screenshots below for the gateway in action._
 
 ---
 
@@ -197,7 +195,7 @@ push to main
 
 **Required secrets:**
 
-All 7 secrets are **org-level on `andrelair-platform`** (visibility: all). New repos inherit them automatically — no per-repo setup needed.
+All 7 secrets are **org-level on `KanmegneTabouguie`** (visibility: all). New repos inherit them automatically — no per-repo setup needed.
 
 | Secret | Purpose |
 |---|---|
@@ -235,4 +233,4 @@ All 7 secrets are **org-level on `andrelair-platform`** (visibility: all). New r
 
 ## License
 
-[MIT](LICENSE) © andrelair-platform
+[MIT](LICENSE) © KanmegneTabouguie
